@@ -1,0 +1,32 @@
+PINGPLUS MEDIA — CONTROL 38 HISTORICAL EVIDENCE MANIFEST
+Assessment date: 31 October 2026
+External sanitized reference copy: 30 November 2026
+Algorithm: SHA-256
+
+The following hashes were recorded for original QA artifacts. Directory paths and sensitive metadata have been omitted. These are historical references, not hashes of this repository's disclosure files. Original artifacts are not attached; integrity cannot be independently checked here without obtaining the corresponding original bytes.
+
+80780ab66414697297d6d80e4830ac171c55cf875f3c84c444ffa2b81caf47b0  nmap-qa-scan.txt  1265 bytes
+398ad19d7d725000830267abbf1724605df6b6e0d55ec061e20b81f725c4bd98  nuclei-edge-scan.txt  1213 bytes
+ca98e2d779b8888e5fb31fcfa7bef324e382ae2d7d9ddcd329d75f0da7824c6d  testssl-edge-443.txt  15071 bytes
+8f991b0995625898dca9998883638c612eb188b0af198e2b71aca47e8983aa49  tenant-isolation-results.txt  1655 bytes
+4972388c5ad247cd42ec9fdef89602c9fe764dc001d1b15ff86df0453f0fc67c  verify_tenant_isolation.js  5593 bytes
+aa7e5e778660507cc2afcc8eab632552e4f21e29edc50396fee14d12ffb3b2ff  http-headers.txt  1471 bytes
+4cebfa4861b643f6ffedafce1e44a305ef7c328c8be1db125e7fff5994e5f69f  nuclei-security-headers.txt  628 bytes
+4cbeb66990b6ed9e633b34d8cce0c8d20b57daa341676e6d52ebb4d77f7edcff  nuclei-version.txt  209 bytes
+e376222dec99940488c7019440a67ef25c3c28eb70517d2838c09e7f95ea4692  cipher-aead-output.txt  3876 bytes
+462e7d86ba5f68d9a4b4f07d4e447f4aa5672631de8631d3be813f409b9186ee  cipher-cbc-output.txt  814 bytes
+6c167fffeb35f595f626b1fdb5144c3f8c0e1bff3c4d3343b4a36ef83362d480  headers-after-recreate.txt  473 bytes
+b0bcafd3f784a82c21225e41b258c6d9ccbf7c88e750d79e6ec6a1340c982025  smpp-tls-e2e-39f6c60.txt  2800 bytes
+4d01aaeba81409d6c4225ef710fd37861cacfd02e84b6c5a6a18c574ad9494b6  keycloak-mfa-e2e-transcript.txt  2444 bytes
+1e9cad7bb786d6c81e4bdc49769f6ac30c7ff2959e6a8c975403e6832eff98cb  keycloak-mfa-claims-only.json  468 bytes
+abdad8f0536ce26310eccabe50e1415f32aa908a313e08c20fc0e9ce0ea1f0c2  peer-allowlist-e2e-transcript.txt  1503 bytes
+35f2f89966fc3262c07f4baf524a473044c16892ed062540a96fd6fc783f2085  timescale-integration-test-20261030.log  1209 bytes
+b147eb39f83dd227ccf97b1603f680798c4082d2ee7521b41966fb6b435088bb  timescale-legacy-safety-proof.txt  3643 bytes
+d6be3a960f0d5e4ce13d0543b7b626b98de9c505a5f53c6332c68456640fb7a4  SHA256SUMS.txt  1771 bytes
+8dbf33d422894a3b4ec3d5e06bbdcc0adf64a40025ba110167fb559a7bd00bd9  chromium-browser-results.json  3114 bytes
+78b7964908296458e16d743b75af7dbd9c74c37954c37adb6f44df8c726eba79  browser-versions.txt  70 bytes
+8cc2c20529fec73b4860383bd8f07bff0d79bff7b4359c6d63ba8c553866406e  macos-ca-verification.txt  222 bytes
+6b6e0276ce63d5a0e20e029246f7d29646e482e3f3698076f0cc14416700d25f  safari-keycloak-login.png  155463 bytes
+7a97370d241e89bfc1367da49f0b8039263d9c7cb21f8484e2356b70d2eb47b5  safari-login-branding.png  169849 bytes
+
+Exact commands and exit codes were not retained for some scans; independent assessor and retest evidence are not established.
