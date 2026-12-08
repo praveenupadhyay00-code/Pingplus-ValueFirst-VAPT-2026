@@ -1,3 +1,9 @@
+# Pingplus Media | ValueFirst TPRM — 2026 reviewer evidence
+
+**[Complete control-wise evidence index (01–50)](TPRM-01-50/README.md)** — historical source mapping, recorded technical excerpts, policy links and limitations. Existing Control 38 evidence is preserved below. No Google Sheets changes were made.
+
+---
+
 # Pingplus Media | ValueFirst TPRM — Control 38
 
 **Assessment:** Internal Vulnerability Assessment and Penetration Testing (VAPT), 31 October 2026  

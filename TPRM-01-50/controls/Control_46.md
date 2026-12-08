@@ -1,0 +1,18 @@
+# Control 46 — RTO (<4h) and RPO (<15m) achieved
+
+Historical internal classification: **P** (2 November 2026; not an auditor disposition).
+
+## Evidence and limitation
+
+Measured DB restore ~3m, cold-start app recovery 1.85s, WAL lag <60s; full-service recovery <4m achieved in isolated test.
+
+Reviewer clarification: Source reports isolated RTO 3m 23.85s and RPO under 60s against 4h/15m targets. Original timing artifacts not independently reproduced; does not establish live alternate-site failover.
+
+## References
+
+- [Published policy](https://pingplusmedia.com/compliance/business-continuity-governance/) (source-listed URL; not revalidated in this transfer).
+- Private source evidence: `docs/compliance/valuefirst-tprm-2026/public-evidence/backup-and-dr/ISOLATED_RECOVERY_REHEARSAL_AND_RTO_RPO.md` at commit `7a84c6c7f344ef59fc3d9b5c5225118bdba965b7`.
+- Source matrix: `docs/compliance/valuefirst-tprm-2026/public-evidence/evidence-index/CONTROL_EVIDENCE_REGISTER.md`, blob `56ff9577c636646256bd374728e77ca72c5f4082`.
+- [Recorded receipt: BACKUP_STATUS_20261102](../receipts/BACKUP_STATUS_20261102.md)
+
+This page is an evidence mapping and source-derived summary, not a new audit, signed attestation, or independently verified test. Original restricted records may be requested through Pingplus Media's compliance contact.
