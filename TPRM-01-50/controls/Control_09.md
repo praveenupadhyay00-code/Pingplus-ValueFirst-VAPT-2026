@@ -1,5 +1,12 @@
 # Control 09 — Password complexity & 90-day change policy
 
+## Open public evidence directly
+
+- [Password policy and revocation evidence](https://github.com/praveenupadhyay00-code/Pingplus-ValueFirst-VAPT-2026/blob/main/TPRM-01-50/receipts/PASSWORD_AND_REVOCATION_EVIDENCE.md)
+
+All evidence links above open public repository files. Where the underlying signed record or raw test is unavailable, the linked file states its scope and limitations.
+
+
 Historical internal classification: **P** (2 November 2026; not an auditor disposition).
 
 ## Evidence and limitation
@@ -11,7 +18,7 @@ Reviewer clarification: Complexity is reported; mandatory 90-day expiry across r
 ## References
 
 - [Published policy](https://pingplusmedia.com/compliance/access-control-mfa/) (source-listed URL; not revalidated in this transfer).
-- Private source evidence: `docs/compliance/valuefirst-tprm-2026/public-evidence/identity-access/PASSWORD_POLICY_AND_REVOCATION_CONTROLS.md` at commit `7a84c6c7f344ef59fc3d9b5c5225118bdba965b7`.
+- Original source provenance (not a reviewer link): `docs/compliance/valuefirst-tprm-2026/public-evidence/identity-access/PASSWORD_POLICY_AND_REVOCATION_CONTROLS.md` at commit `7a84c6c7f344ef59fc3d9b5c5225118bdba965b7`.
 - Source matrix: `docs/compliance/valuefirst-tprm-2026/public-evidence/evidence-index/CONTROL_EVIDENCE_REGISTER.md`, blob `56ff9577c636646256bd374728e77ca72c5f4082`.
 - [Recorded receipt: APP_READONLY_20261102](../receipts/APP_READONLY_20261102.md)
 
