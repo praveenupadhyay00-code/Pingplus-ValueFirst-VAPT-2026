@@ -56,3 +56,18 @@ Source snapshot: 2 November 2026, Only-SMPP commit `7a84c6c7f344ef59fc3d9b5c5225
 | 48 | Corporate email MFA enforced | P | [Control 48](controls/Control_48.md) |
 | 49 | Corporate MDM solution deployed | P | [Control 49](controls/Control_49.md) |
 | 50 | Remote account wipe & session revocation | P | [Control 50](controls/Control_50.md) |
+
+
+## Supporting source documents and extracts
+
+- [03_ISMS_POLICY.md](supporting/03_ISMS_POLICY.md)
+- [29_31_INCIDENT_RESPONSE_POLICY.md](supporting/29_31_INCIDENT_RESPONSE_POLICY.md)
+- [21_25_DATA_RETENTION_POLICY.md](supporting/21_25_DATA_RETENTION_POLICY.md)
+- [44_46_CONTINUITY_POLICY.md](supporting/44_46_CONTINUITY_POLICY.md)
+- [04_CERTIFICATION_RECORD.md](supporting/04_CERTIFICATION_RECORD.md)
+- [39_ANNUAL_VAPT_SCHEDULE.md](supporting/39_ANNUAL_VAPT_SCHEDULE.md)
+- [45_46_RECOVERY_REHEARSAL.md](supporting/45_46_RECOVERY_REHEARSAL.md)
+- [06_08_RISK_GOVERNANCE.md](supporting/06_08_RISK_GOVERNANCE.md)
+- [05_08_13_27_28_32_OPERATING_RECORDS.md](supporting/05_08_13_27_28_32_OPERATING_RECORDS.md)
+- [02_30_41_43_THIRD_PARTY_GOVERNANCE.md](supporting/02_30_41_43_THIRD_PARTY_GOVERNANCE.md)
+- [38_40_VAPT_DISPOSITION.md](supporting/38_40_VAPT_DISPOSITION.md)
