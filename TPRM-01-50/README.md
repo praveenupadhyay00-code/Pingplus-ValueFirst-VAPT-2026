@@ -71,3 +71,13 @@ Source snapshot: 2 November 2026, Only-SMPP commit `7a84c6c7f344ef59fc3d9b5c5225
 - [05_08_13_27_28_32_OPERATING_RECORDS.md](supporting/05_08_13_27_28_32_OPERATING_RECORDS.md)
 - [02_30_41_43_THIRD_PARTY_GOVERNANCE.md](supporting/02_30_41_43_THIRD_PARTY_GOVERNANCE.md)
 - [38_40_VAPT_DISPOSITION.md](supporting/38_40_VAPT_DISPOSITION.md)
+
+## Additional recorded execution report excerpts
+
+- [QA_OPERATIONAL_ACCEPTANCE_20261031.md](recorded-tests/QA_OPERATIONAL_ACCEPTANCE_20261031.md)
+- [QA_INITIAL_BLOCKED_RESULTS_20261030.md](recorded-tests/QA_INITIAL_BLOCKED_RESULTS_20261030.md)
+- [TESTLAB_RETENTION_20261031.md](recorded-tests/TESTLAB_RETENTION_20261031.md)
+- [QA_CLOSURE_20261031.md](recorded-tests/QA_CLOSURE_20261031.md)
+- [MFA_PRODUCTION_ACCEPTANCE_20261102.md](recorded-tests/MFA_PRODUCTION_ACCEPTANCE_20261102.md)
+
+The original VAPT matrix and raw-artifact hash references are in the repository root. Separate raw files named in the manifest were stored outside Git; they have not been recovered from the source tree. A hash is not the raw artifact.
